@@ -3,8 +3,8 @@
 A windshield heads-up display that reads vehicle speed **directly from the car's CAN bus**, with no ELM327 dongle and no GPS. An STM32L432KC talks the OBD-II protocol natively through a CAN transceiver, converts to mph, and drives a two-digit seven-segment display that is mounted face-up on the dashboard and read as a reflection in the windshield.
 
 <p align="center">
-  <img src="images/hero.jpg" width="360" alt="The speed reflected in the windshield reading 9 mph, with the display unit on the dashboard below">
-  <img src="images/demo.gif" width="352" alt="The reflected speed counting up from 1 to 14 mph as the car pulls away">
+  <img src="images/hero.jpg" width="49%" alt="The speed reflected in the windshield reading 9 mph, with the display unit on the dashboard below">
+  <img src="images/demo.gif" width="48%" alt="The reflected speed counting up from 1 to 14 mph as the car pulls away">
 </p>
 
 <p align="center"><sub>Left: the reflection at 9 mph, with the display in its housing on the dashboard. Right: pulling away from a stop, 1 to 14 mph.</sub></p>
