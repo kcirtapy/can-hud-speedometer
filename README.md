@@ -3,12 +3,11 @@
 A windshield heads-up display that reads vehicle speed **directly from the car's CAN bus**, with no ELM327 dongle and no GPS. An STM32L432KC talks the OBD-II protocol natively through a CAN transceiver, converts to mph, and drives a two-digit seven-segment display that is mounted face-up on the dashboard and read as a reflection in the windshield.
 
 <p align="center">
-  <img src="images/hero.jpg" width="600" alt="The HUD reflected in the windshield at night, showing current speed">
+  <img src="images/hero.jpg" width="360" alt="The speed reflected in the windshield reading 9 mph, with the display unit on the dashboard below">
+  <img src="images/demo.gif" width="352" alt="The reflected speed counting up from 1 to 14 mph as the car pulls away">
 </p>
 
-<p align="center">
-  <img src="images/demo.gif" width="600" alt="Digits updating as the car accelerates">
-</p>
+<p align="center"><sub>Left: the reflection at 9 mph, with the display in its housing on the dashboard. Right: pulling away from a stop, 1 to 14 mph.</sub></p>
 
 ---
 
@@ -85,11 +84,7 @@ Both digits share one set of seven segment lines and are multiplexed at 500 Hz e
 | USB car charger and micro-USB cable | 1 | $10 | Powers the board from the accessory socket |
 | HUD reflective windshield film | 1 | $5 | Suppresses the double image from the two glass surfaces |
 
-Schematic and full wiring tables are in [`hardware/`](hardware/) and [`docs/BUILD_GUIDE.md`](docs/BUILD_GUIDE.md).
-
-<p align="center">
-  <img src="hardware/schematic.png" width="700" alt="Schematic">
-</p>
+Full wiring tables are in [`hardware/`](hardware/) and [`docs/BUILD_GUIDE.md`](docs/BUILD_GUIDE.md).
 
 ---
 
@@ -192,9 +187,9 @@ Use at your own risk.
 │   ├── src/main.c
 │   ├── include/stm32l4xx_hal_conf.h
 │   └── platformio.ini
-├── hardware/          wiring tables, component reasoning, schematic
+├── hardware/          wiring tables and component reasoning
 ├── docs/              full build guide
-└── images/            photos and demo GIF
+└── images/            photo and demo GIF
 ```
 
 ## Possible extensions

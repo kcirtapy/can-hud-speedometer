@@ -15,7 +15,7 @@ mph, mirrored, so it reads correctly when reflected in the windshield.
 | 4 | OBD-II male connector pigtail (or splitter cable) | 1 | $5-8 | Only 3 wires used: CAN-H, CAN-L, ground. A splitter is nicer because it leaves the port free for a scan tool |
 | 5 | USB car charger (name-brand, 1 A+) + micro-USB cable | 1 | $8-12 | This IS the buck converter: it plugs into the 12 V accessory socket. Avoid gas-station-cheap ones, since noisy power shows up as random glitches |
 | 6 | Resistors, 150 Ω (100 Ω also works, see the §4 note) | 7 | $1 | Sets segment current: 150 Ω ≈ 9 mA, 100 Ω ≈ 13 mA |
-| 7 | PNP transistors, 2N2907 / BC327 / 2N3906 | 2 | $1 | Digit switching. The display is **common anode**, which needs high-side switches, so N-channel parts like the BS170 won't work here |
+| 7 | PNP transistors, 2N2907 / BC327 / 2N3906 | 2 | $1 | Digit switching. The display is **common anode**, which needs high-side switches, so NPN transistors and N-channel MOSFETs won't work here |
 | 8 | Resistors, 1 kΩ | 2 | $1 | PNP base resistors |
 | 9 | HUD reflective windshield film (about 10×15 cm) | 1 | $5 | Kills the double-image ghosting and boosts daytime contrast |
 | 10 | Perfboard, stranded hookup wire, header pins | | $3 | Use stranded wire throughout: solid core fatigues under vibration |

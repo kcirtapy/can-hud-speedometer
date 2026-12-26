@@ -62,7 +62,3 @@ On the TO-92 package with the flat face toward you and the legs pointing down, t
 **Why the transistors are not optional.** Multiplexing is done entirely in software, so the transistors add no logic. They exist because the common pin carries the sum of every lit segment current, and a GPIO is rated for 20 mA absolute maximum and only about 8 mA within specification. Driven directly the pin sags, and the display dims progressively as more segments light, which is invisible indoors and very visible reflected off glass in daylight.
 
 **Why the segment resistors are not optional either.** The STM32's internal pull-ups are about 40 kohm and only bias inputs, so they cannot stand in for current limiting. And with the PNPs supplying a stiff 3.3 V, nothing but these resistors stops the segment current from running away.
-
-## Schematic
-
-`schematic.png` goes in this folder, exported from the KiCad project kept alongside it.
